@@ -27,12 +27,11 @@ MouseArea {
         Behavior on color { ColorAnimation { duration: Tokens.fast } }
     }
 
-    Kirigami.Icon {
+    Glyph {
         anchors.centerIn: parent
         width: button.iconSize
         height: width
-        source: button.source
-        isMask: true
+        name: button.source
         color: button.color
         scale: button.pressed ? 0.88 : 1
         Behavior on scale { NumberAnimation { duration: Tokens.fast; easing.type: Easing.OutCubic } }

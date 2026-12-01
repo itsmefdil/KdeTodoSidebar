@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
 import "../theme"
 import "../controls"
 import "../backends"
@@ -46,14 +45,13 @@ Item {
             radius: 10
             color: Tokens.fieldBg
 
-            Kirigami.Icon {
+            Glyph {
                 id: searchIcon
                 x: 10
                 anchors.verticalCenter: parent.verticalCenter
                 width: Tokens.iconSize
                 height: width
-                source: Tokens.icon("search")
-                isMask: true
+                name: "search"
                 color: Tokens.textSecondary
             }
             InlineField {
@@ -78,7 +76,7 @@ Item {
                 anchors.rightMargin: 3
                 anchors.verticalCenter: parent.verticalCenter
                 visible: search.text.length > 0
-                source: Tokens.icon("clear")
+                source: "clear"
                 toolTip: i18n("Clear search")
                 onClicked: search.text = ""
             }
@@ -135,7 +133,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Today")
-                        icon: Tokens.icon("calendar-today")
+                        icon: "calendar-today"
                         color: Tokens.todayColor
                         count: page.counts.today
                         onClicked: page.openView({ kind: "today" }, title, color)
@@ -143,7 +141,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Scheduled")
-                        icon: Tokens.icon("calendar")
+                        icon: "calendar"
                         color: Tokens.scheduledColor
                         count: page.counts.scheduled
                         onClicked: page.openView({ kind: "scheduled" }, title, color)
@@ -151,7 +149,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("All")
-                        icon: Tokens.icon("tray")
+                        icon: "tray"
                         color: Tokens.allColor
                         count: page.counts.all
                         onClicked: page.openView({ kind: "all" }, title, color)
@@ -159,7 +157,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Completed")
-                        icon: Tokens.icon("check")
+                        icon: "check"
                         color: Tokens.completedColor
                         count: page.counts.completed
                         onClicked: page.openView({ kind: "completed" }, title, color)
@@ -222,12 +220,11 @@ Item {
                                     height: width
                                     radius: width / 2
                                     color: listRow.modelData.color
-                                    Kirigami.Icon {
+                                    Glyph {
                                         anchors.centerIn: parent
                                         width: Tokens.iconSize
                                         height: width
-                                        source: Tokens.icon("list")
-                                        isMask: true
+                                        name: "list"
                                         color: "white"
                                     }
                                 }
@@ -261,7 +258,7 @@ Item {
                                     id: edit
                                     anchors.right: countText.left
                                     anchors.verticalCenter: parent.verticalCenter
-                                    source: Tokens.icon("edit")
+                                    source: "edit"
                                     toolTip: i18n("Edit list")
                                     opacity: listRow.containsMouse ? 1 : 0
                                     enabled: opacity > 0
@@ -277,15 +274,14 @@ Item {
                                     color: Tokens.textSecondary
                                     font.pixelSize: Tokens.titleSize
                                 }
-                                Kirigami.Icon {
+                                Glyph {
                                     id: chevron
                                     anchors.right: parent.right
                                     anchors.rightMargin: 8
                                     anchors.verticalCenter: parent.verticalCenter
                                     width: Tokens.iconSize
                                     height: width
-                                    source: Tokens.icon("chevron-right")
-                                    isMask: true
+                                    name: "chevron-right"
                                     color: Tokens.textSecondary
                                 }
                                 Rectangle {
@@ -305,7 +301,7 @@ Item {
         TextButton {
             visible: !page.searching
             text: i18n("Add List")
-            icon: Tokens.icon("plus")
+            icon: "plus"
             onClicked: page.editList(-1)
         }
     }

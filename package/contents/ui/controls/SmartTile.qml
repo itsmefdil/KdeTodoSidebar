@@ -1,5 +1,4 @@
 import QtQuick
-import org.kde.kirigami as Kirigami
 import "../theme"
 
 // One of the Today / Scheduled / All / Completed tiles on the home page.
@@ -34,12 +33,11 @@ MouseArea {
             height: width
             radius: width / 2
             color: tile.color
-            Kirigami.Icon {
+            Glyph {
                 anchors.centerIn: parent
                 width: Tokens.iconSize
                 height: width
-                source: tile.icon
-                isMask: true
+                name: tile.icon
                 color: "white"
             }
         }

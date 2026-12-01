@@ -1,5 +1,4 @@
 import QtQuick
-import org.kde.kirigami as Kirigami
 import "../theme"
 
 // Link-style button: optional icon plus text, in the accent (or given) color.
@@ -26,13 +25,12 @@ MouseArea {
         spacing: 6
         opacity: button.pressed ? 0.55 : (button.containsMouse ? 0.85 : 1)
 
-        Kirigami.Icon {
+        Glyph {
             visible: button.icon.length > 0
             anchors.verticalCenter: parent.verticalCenter
             width: Tokens.iconSize + 2
             height: width
-            source: button.icon
-            isMask: true
+            name: button.icon
             color: Tokens.readable(button.color)
         }
         Text {

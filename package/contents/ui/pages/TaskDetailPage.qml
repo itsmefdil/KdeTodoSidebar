@@ -172,7 +172,7 @@ Item {
                 TextButton {
                     Layout.topMargin: Tokens.spacing
                     text: i18n("Delete Reminder")
-                    icon: Tokens.icon("trash")
+                    icon: "trash"
                     color: Tokens.danger
                     onClicked: page.store.deleteTask(page.taskId)
                 }

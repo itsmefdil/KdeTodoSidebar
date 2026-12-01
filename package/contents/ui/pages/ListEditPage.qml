@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
 import "../theme"
 import "../controls"
 
@@ -55,12 +54,11 @@ Item {
             radius: 32
             color: page.chosenColor
             Behavior on color { ColorAnimation { duration: Tokens.normal } }
-            Kirigami.Icon {
+            Glyph {
                 anchors.centerIn: parent
                 width: 30
                 height: 30
-                source: Tokens.icon("list")
-                isMask: true
+                name: "list"
                 color: "white"
             }
         }
@@ -127,7 +125,7 @@ Item {
         TextButton {
             visible: page.canDelete
             text: i18n("Delete List")
-            icon: Tokens.icon("trash")
+            icon: "trash"
             color: Tokens.danger
             onClicked: confirm.visible = true
         }

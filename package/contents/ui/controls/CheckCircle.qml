@@ -1,5 +1,4 @@
 import QtQuick
-import org.kde.kirigami as Kirigami
 import "../theme"
 
 // Reminders-style completion circle: an outlined ring that fills with the list
@@ -30,12 +29,11 @@ MouseArea {
         Behavior on color { ColorAnimation { duration: Tokens.fast } }
         Behavior on scale { NumberAnimation { duration: Tokens.fast; easing.type: Easing.OutCubic } }
 
-        Kirigami.Icon {
+        Glyph {
             anchors.centerIn: parent
             width: parent.width * 0.7
             height: width
-            source: Tokens.icon("check")
-            isMask: true
+            name: "check"
             color: "white"
             scale: check.checked ? 1 : 0
             Behavior on scale { NumberAnimation { duration: Tokens.normal; easing.type: Easing.OutBack } }

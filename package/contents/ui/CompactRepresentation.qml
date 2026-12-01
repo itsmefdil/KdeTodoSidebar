@@ -4,10 +4,11 @@ import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
 import org.kde.kirigami as Kirigami
 import "theme"
+import "controls"
 
-// Panel icon: our own to-do glyph plus a "‹" arrow (bundled in contents/icons,
-// so it looks the same under every icon theme). The arrow turns into "›" while the
-// sidebar is open, so it always points the way the sidebar will move.
+// Panel icon: our own to-do glyph (controls/Glyph.qml) plus a "‹" arrow. The
+// arrow turns into "›" while the sidebar is open, so it always points the way
+// the sidebar will move.
 MouseArea {
     id: compact
 
@@ -39,13 +40,11 @@ MouseArea {
         scale: compact.pressed ? 0.9 : 1
         Behavior on scale { NumberAnimation { duration: Tokens.fast; easing.type: Easing.OutCubic } }
 
-        Kirigami.Icon {
+        Glyph {
             width: compact.glyph
             height: width
-            source: Tokens.icon("panel")
-            isMask: true
+            name: "panel"
             color: Kirigami.Theme.textColor
-            active: compact.containsMouse || compact.open
 
             Rectangle {
                 visible: compact.badge > 0
@@ -68,12 +67,11 @@ MouseArea {
             }
         }
 
-        Kirigami.Icon {
+        Glyph {
             visible: compact.showArrow
             width: compact.arrowGlyph
             height: width
-            source: Tokens.icon("chevron-left")
-            isMask: true
+            name: "chevron-left"
             color: Kirigami.Theme.textColor
             opacity: 0.8
             rotation: compact.open ? 180 : 0

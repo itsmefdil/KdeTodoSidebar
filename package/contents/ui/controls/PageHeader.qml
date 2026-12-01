@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Layouts
-import org.kde.kirigami as Kirigami
 import "../theme"
 
 // Top bar of a page: an optional "‹ Back" link on the left and action buttons
@@ -31,12 +30,11 @@ RowLayout {
             anchors.verticalCenter: parent.verticalCenter
             spacing: 2
             opacity: parent.pressed ? 0.6 : 1
-            Kirigami.Icon {
+            Glyph {
                 anchors.verticalCenter: parent.verticalCenter
                 width: Tokens.iconSize + 2
                 height: width
-                source: Tokens.icon("chevron-left")
-                isMask: true
+                name: "chevron-left"
                 color: Tokens.actionColor
             }
             Text {

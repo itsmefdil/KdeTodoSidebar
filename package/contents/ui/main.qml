@@ -60,7 +60,7 @@ PlasmoidItem {
     Binding { target: Tokens; property: "animationsEnabled"; value: Plasmoid.configuration.animations }
     Binding { target: Tokens; property: "sidebarWidth"; value: Plasmoid.configuration.sidebarWidth }
 
-    Plasmoid.icon: Tokens.icon("panel")
+    Plasmoid.icon: "view-task"   // only Plasma's own UI (widget explorer) shows this
     toolTipMainText: i18n("Todo")
     toolTipSubText: todayCount > 0 ? i18np("%1 reminder due today", "%1 reminders due today", todayCount)
                                    : i18n("Nothing due today")

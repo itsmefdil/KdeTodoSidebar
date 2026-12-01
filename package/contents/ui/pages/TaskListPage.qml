@@ -68,13 +68,13 @@ Item {
 
             IconButton {
                 visible: !page.isCompletedView
-                source: page.showCompleted ? Tokens.icon("eye-off") : Tokens.icon("eye")
+                source: page.showCompleted ? "eye-off" : "eye"
                 toolTip: page.showCompleted ? i18n("Hide completed") : i18n("Show completed")
                 onClicked: page.showCompleted = !page.showCompleted
             }
             IconButton {
                 visible: page.isList
-                source: Tokens.icon("edit")
+                source: "edit"
                 toolTip: i18n("Edit list")
                 onClicked: page.editList(page.view.listId)
             }
@@ -210,7 +210,7 @@ Item {
         TextButton {
             visible: !page.isCompletedView
             text: i18n("New Reminder")
-            icon: Tokens.icon("plus")
+            icon: "plus"
             color: page.listInfo ? page.listInfo.color : page.color
             onClicked: listView.footerItem.focusField()
         }
