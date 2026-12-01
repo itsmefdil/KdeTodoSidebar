@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Fadilah Riczky"
+            }
+        ],
+        "BugReportUrl": "https://github.com/itsmefdil/KdeTodoSidebar/issues",
+        "Category": "Utilities",
+        "Description": "A Reminders-style to-do sidebar that slides in from the right edge of the screen",
+        "Icon": "view-task",
+        "Id": "io.github.itsmefdil.kdetodosidebar",
+        "License": "GPL-3.0-or-later",
+        "Name": "Todo Sidebar",
+        "Version": "1.0.0",
+        "Website": "https://github.com/itsmefdil/KdeTodoSidebar"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
