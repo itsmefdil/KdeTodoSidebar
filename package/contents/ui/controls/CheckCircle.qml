@@ -34,7 +34,7 @@ MouseArea {
             anchors.centerIn: parent
             width: parent.width * 0.7
             height: width
-            source: "checkmark-symbolic"
+            source: Tokens.icon("check")
             isMask: true
             color: "white"
             scale: check.checked ? 1 : 0

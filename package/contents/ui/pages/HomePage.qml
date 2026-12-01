@@ -52,7 +52,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 width: Tokens.iconSize
                 height: width
-                source: "search-symbolic"
+                source: Tokens.icon("search")
                 isMask: true
                 color: Tokens.textSecondary
             }
@@ -78,7 +78,7 @@ Item {
                 anchors.rightMargin: 3
                 anchors.verticalCenter: parent.verticalCenter
                 visible: search.text.length > 0
-                source: "edit-clear-symbolic"
+                source: Tokens.icon("clear")
                 toolTip: i18n("Clear search")
                 onClicked: search.text = ""
             }
@@ -135,7 +135,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Today")
-                        icon: "view-calendar-day-symbolic"
+                        icon: Tokens.icon("calendar-today")
                         color: Tokens.todayColor
                         count: page.counts.today
                         onClicked: page.openView({ kind: "today" }, title, color)
@@ -143,7 +143,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Scheduled")
-                        icon: "view-calendar-symbolic"
+                        icon: Tokens.icon("calendar")
                         color: Tokens.scheduledColor
                         count: page.counts.scheduled
                         onClicked: page.openView({ kind: "scheduled" }, title, color)
@@ -151,7 +151,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("All")
-                        icon: "view-list-symbolic"
+                        icon: Tokens.icon("tray")
                         color: Tokens.allColor
                         count: page.counts.all
                         onClicked: page.openView({ kind: "all" }, title, color)
@@ -159,7 +159,7 @@ Item {
                     SmartTile {
                         Layout.fillWidth: true
                         title: i18n("Completed")
-                        icon: "checkmark-symbolic"
+                        icon: Tokens.icon("check")
                         color: Tokens.completedColor
                         count: page.counts.completed
                         onClicked: page.openView({ kind: "completed" }, title, color)
@@ -226,7 +226,7 @@ Item {
                                         anchors.centerIn: parent
                                         width: Tokens.iconSize
                                         height: width
-                                        source: "view-list-symbolic"
+                                        source: Tokens.icon("list")
                                         isMask: true
                                         color: "white"
                                     }
@@ -261,7 +261,7 @@ Item {
                                     id: edit
                                     anchors.right: countText.left
                                     anchors.verticalCenter: parent.verticalCenter
-                                    source: "document-edit-symbolic"
+                                    source: Tokens.icon("edit")
                                     toolTip: i18n("Edit list")
                                     opacity: listRow.containsMouse ? 1 : 0
                                     enabled: opacity > 0
@@ -284,7 +284,7 @@ Item {
                                     anchors.verticalCenter: parent.verticalCenter
                                     width: Tokens.iconSize
                                     height: width
-                                    source: "go-next-symbolic"
+                                    source: Tokens.icon("chevron-right")
                                     isMask: true
                                     color: Tokens.textSecondary
                                 }
@@ -305,7 +305,7 @@ Item {
         TextButton {
             visible: !page.searching
             text: i18n("Add List")
-            icon: "list-add-symbolic"
+            icon: Tokens.icon("plus")
             onClicked: page.editList(-1)
         }
     }

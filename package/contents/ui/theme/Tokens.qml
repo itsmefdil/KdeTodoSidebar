@@ -22,6 +22,11 @@ QtObject {
     function luminance(c) { return 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b }
     // A color used for *small text or icons* on the sidebar background. Saturated
     // list colors are too dark on a dark sheet, so they are tinted toward white.
+    // Every icon is a bundled SVG from contents/icons, never the icon theme, so the
+    // widget looks the same everywhere. The "tds-" prefix matters: Kirigami looks a
+    // file name up in the icon theme first, so a plain "search.svg" gets the theme icon.
+    // Use with isMask: true to tint it.
+    function icon(name) { return Qt.resolvedUrl("../../icons/tds-" + name + ".svg") }
     function readable(c) { return dark ? Qt.tint(c, Qt.rgba(1, 1, 1, 0.35)) : Qt.darker(c, 1.15) }
 
     readonly property bool dark: luminance(backgroundColor) < 0.5

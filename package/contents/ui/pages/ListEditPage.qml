@@ -59,7 +59,7 @@ Item {
                 anchors.centerIn: parent
                 width: 30
                 height: 30
-                source: "view-list-symbolic"
+                source: Tokens.icon("list")
                 isMask: true
                 color: "white"
             }
@@ -127,7 +127,7 @@ Item {
         TextButton {
             visible: page.canDelete
             text: i18n("Delete List")
-            icon: "edit-delete-symbolic"
+            icon: Tokens.icon("trash")
             color: Tokens.danger
             onClicked: confirm.visible = true
         }

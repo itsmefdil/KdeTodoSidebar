@@ -35,7 +35,7 @@ RowLayout {
                 anchors.verticalCenter: parent.verticalCenter
                 width: Tokens.iconSize + 2
                 height: width
-                source: "go-previous-symbolic"
+                source: Tokens.icon("chevron-left")
                 isMask: true
                 color: Tokens.actionColor
             }

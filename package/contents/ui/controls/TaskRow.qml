@@ -149,7 +149,7 @@ Item {
         anchors.right: parent.right
         anchors.rightMargin: 4
         y: 6
-        source: "documentinfo-symbolic"
+        source: Tokens.icon("info")
         color: Tokens.actionColor
         toolTip: i18n("Details")
         opacity: hover.hovered || titleField.activeFocus ? 1 : 0

@@ -42,7 +42,7 @@ MouseArea {
         Kirigami.Icon {
             width: compact.glyph
             height: width
-            source: Qt.resolvedUrl("../icons/todo-sidebar.svg")
+            source: Tokens.icon("panel")
             isMask: true
             color: Kirigami.Theme.textColor
             active: compact.containsMouse || compact.open
@@ -72,7 +72,7 @@ MouseArea {
             visible: compact.showArrow
             width: compact.arrowGlyph
             height: width
-            source: Qt.resolvedUrl("../icons/chevron-left.svg")
+            source: Tokens.icon("chevron-left")
             isMask: true
             color: Kirigami.Theme.textColor
             opacity: 0.8

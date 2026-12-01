@@ -43,8 +43,8 @@ ColumnLayout {
             font.pixelSize: Tokens.titleSize
             font.weight: Font.DemiBold
         }
-        IconButton { source: "go-previous-symbolic"; toolTip: i18n("Previous month"); onClicked: cal.shift(-1) }
-        IconButton { source: "go-next-symbolic"; toolTip: i18n("Next month"); onClicked: cal.shift(1) }
+        IconButton { source: Tokens.icon("chevron-left"); toolTip: i18n("Previous month"); onClicked: cal.shift(-1) }
+        IconButton { source: Tokens.icon("chevron-right"); toolTip: i18n("Next month"); onClicked: cal.shift(1) }
     }
 
     Grid {
