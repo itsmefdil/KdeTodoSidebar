@@ -5,7 +5,8 @@ import org.kde.plasma.core as PlasmaCore
 import org.kde.kirigami as Kirigami
 import "theme"
 
-// Panel icon: a to-do glyph plus a "‹" arrow. The arrow turns into "›" while the
+// Panel icon: our own to-do glyph plus a "‹" arrow (bundled in contents/icons,
+// so it looks the same under every icon theme). The arrow turns into "›" while the
 // sidebar is open, so it always points the way the sidebar will move.
 MouseArea {
     id: compact
@@ -41,7 +42,7 @@ MouseArea {
         Kirigami.Icon {
             width: compact.glyph
             height: width
-            source: "view-task"
+            source: Qt.resolvedUrl("../icons/todo-sidebar.svg")
             isMask: true
             color: Kirigami.Theme.textColor
             active: compact.containsMouse || compact.open
@@ -71,7 +72,7 @@ MouseArea {
             visible: compact.showArrow
             width: compact.arrowGlyph
             height: width
-            source: "go-previous-symbolic"
+            source: Qt.resolvedUrl("../icons/chevron-left.svg")
             isMask: true
             color: Kirigami.Theme.textColor
             opacity: 0.8
